@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>IoT Sentinel Pro</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🏭 IoT Sentinel Pro</h1>
+
+    <button id="darkModeBtn">
+        🌙 Dark Mode
+    </button>
+</header>
+
+<section class="painel">
+
+    <div class="formulario">
+
+        <h2>Cadastrar Sensor</h2>
+
+        <input
+            type="text"
+            id="nome"
+            placeholder="Nome do Sensor">
+
+        <select id="tipo">
+            <option value="TEMPERATURA">Temperatura</option>
+            <option value="PRESSAO">Pressão</option>
+            <option value="UMIDADE">Umidade</option>
+        </select>
+
+        <input
+            type="number"
+            id="valor"
+            placeholder="Valor">
+
+        <button onclick="adicionarSensor()">
+            Adicionar Sensor
+        </button>
+
+    </div>
+
+    <div class="grafico">
+        <canvas id="grafico"></canvas>
+    </div>
+
+</section>
+
+<h2 class="titulo">Sensores Monitorados</h2>
+
+<div id="containerSensores" class="grid"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
